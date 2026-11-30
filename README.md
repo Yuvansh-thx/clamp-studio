@@ -18,6 +18,12 @@
   <img src="https://img.shields.io/badge/Design-100%25_Responsive-orange?style=flat-square" alt="Responsive" />
 </p>
 
+<p align="center">
+  <a href="https://clamp-studio.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-clamp--studio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo on Vercel" />
+  </a>
+</p>
+
 ---
 
 ## 🎬 Video Walkthrough & Interactive Demo

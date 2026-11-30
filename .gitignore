@@ -5,5 +5,7 @@ Thumbs.db
 .idea/
 dist/
 node_modules/
+.vercel
 
 
+.env*
